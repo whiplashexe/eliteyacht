@@ -116,6 +116,126 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Cormorant+Upright:wght@300;400;500;600;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
+
+
+    <style>
+    #header .badge-cart {
+        position: absolute;
+        bottom: -5px;
+        right: -5px;
+        padding: 4px;
+        border-radius: 999em;
+        background-color: white;
+        font-size: 12px;
+        width: 20px;
+        height: 20px;
+        font-weight: bold;
+        z-index: 20;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: black;
+    }
+
+    #header .cart-wrapper {
+        position: absolute;
+        width: 400px;
+        height: 400px;
+        background-color: transparent;
+        top: 50%;
+        left: 50%;
+        right: 50%;
+        visibility: hidden;
+        transform: translate(-5%, 20px);
+        opacity: 0;
+        padding-top: 2rem;
+        transition: all ease-in-out .3s;
+    }
+
+    #header .cart-wrapper .cart-content {
+        display: flex;
+        justify-content: start;
+        align-items: stretch;
+        flex-direction: column;
+        background-color: var(--color3);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 10px;
+        padding: 0;
+    }
+
+    #header .cart-wrapper .cart-content .empty-text {
+        padding: 1rem;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #header .cart-wrapper .cart-content .cart-hover-confirmation {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 1rem;
+    }
+
+    #header .cart-wrapper .cart-content .cart-item {
+        transition: all ease-in-out .3s;
+        display: flex;
+        justify-content: start;
+        align-items: start;
+        gap: 8px;
+        flex-direction: column;
+        padding: 1rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    #header .cart-wrapper .cart-content .cart-item:last-child {
+        border-bottom: none;
+    }
+
+
+    #header .cart-wrapper .cart-content .cart-item h3 {
+        margin: 0;
+        font-size: 18px;
+        font-weight: bold;
+        color: white;
+    }
+
+    #header .cart-wrapper .cart-content .cart-item p {
+        margin: 0;
+        font-size: 16px;
+        color: rgba(255, 255, 255, 0.5);
+    }
+
+
+    #header .cart-wrapper .cart-content .cart-item:hover {
+        background-color: color-mix(in srgb, var(--color3) 50%, white 5%);
+
+    }
+
+    #header .cart-wrapper.active {
+        visibility: visible;
+        opacity: 1;
+        transform: translate(-5%, 0);
+    }
+
+
+    @media (min-width: 768px) {
+        #header .cart-wrapper {
+            left: 50%;
+            right: 50%;
+            transform: translate(-80%, 20px);
+        }
+
+        #header .cart-wrapper.active {
+            visibility: visible;
+            opacity: 1;
+            transform: translate(-80%, 0);
+        }
+    }
+    </style>
+
 </head>
 
 <body>
@@ -322,8 +442,12 @@
                                                         <i class="fa-regular fa-user"></i>
                                                     </a>
 
-                                                    <a href="cart.php" class="nav-icon">
+                                                    <a href="cart.php" class="nav-icon cart-button">
+
                                                         <i class="fa-solid fa-cart-shopping"></i>
+                                                        <div class="cart-wrapper">
+                                                            <div class="cart-content"></div>
+                                                        </div>
                                                     </a>
                                                 </li>
 
@@ -366,8 +490,13 @@
                                     <i class="fa-regular fa-user"></i>
                                 </a>
 
-                                <a href="cart.php" class="nav-icon">
+                                <a href="cart.php" class="nav-icon cart-button">
+
+                                    <span class="badge-cart"></span>
                                     <i class="fa-solid fa-cart-shopping"></i>
+                                    <div class="cart-wrapper">
+                                        <div class="cart-content"></div>
+                                    </div>
                                 </a>
                             </li>
                         </div>
@@ -475,59 +604,7 @@
                         <p style="color: var(--colorp);">HP offers complete watermaking solutions for vessels of all
                             sizes.</p>
                     </div>
-                    <div class="row mt-4">
-                        <div class="col-md-3 col-6 px-md-2 px-1 mb-3">
-                            <div class="card h-100 p-md-3 px-2">
-                                <div class="img w-100">
-                                    <img src="assets/img/HP-SCA.jpg" alt="HP SCA" class="w-100">
-                                </div>
-                                <div class="card-body">
-                                    <h3>HP SCA</h3>
-                                    <p>Compact automatic watermakers for yachts 15–25m.</p>
-                                    <a href="" class="btn btn-add"><i class="fa-solid fa-cart-plus"></i></a>
-                                    <a href="single.php" class="btn">Learn More</a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-3 col-6 px-md-2 px-1 mb-3">
-                            <div class="card h-100 p-md-3 px-2">
-                                <div class="img w-100">
-                                    <img src="assets/img/HP-SC5.jpg" alt="HP SC" class="w-100">
-                                </div>
-                                <div class="card-body">
-                                    <h3>HP SC</h3>
-                                    <p>Super compact modular systems for most vessels.</p>
-                                    <a href="" class="btn btn-add"><i class="fa-solid fa-cart-plus"></i></a>
-                                    <a href="single.php" class="btn">Learn More</a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-3 col-6 px-md-2 px-1 mb-3">
-                            <div class="card h-100 p-md-3 px-2">
-                                <div class="img w-100">
-                                    <img src="assets/img/HP-SCE.jpg" alt="HP SCE" class="w-100">
-                                </div>
-                                <div class="card-body">
-                                    <h3>HP SCE</h3>
-                                    <p>Economic manual systems for work boats and budget builds.</p>
-                                    <a href="" class="btn btn-add"><i class="fa-solid fa-cart-plus"></i></a>
-                                    <a href="single.php" class="btn">Learn More</a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-3 col-6 px-md-2 px-1 mb-3">
-                            <div class="card h-100 p-md-3 px-2">
-                                <div class="img w-100">
-                                    <img src="assets/img/HP-SCD5.jpg" alt="HP SCD" class="w-100">
-                                </div>
-                                <div class="card-body">
-                                    <h3>HP SCD</h3>
-                                    <p>Duplex high output units for superyachts and commercial vessels.</p>
-                                    <a href="" class="btn btn-add"><i class="fa-solid fa-cart-plus"></i></a>
-                                    <a href="single.php" class="btn">Learn More</a>
-                                </div>
-                            </div>
-                        </div>
+                    <div class="row mt-4" id="product-wrapper">
 
                     </div>
                 </div>
@@ -1049,6 +1126,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "||document|var|if|length|function|GTranslateFireEvent|value|createEvent||||||true|else|doGTranslate||getElementById|google_translate_element2|innerHTML|change|try|HTMLEvents|initEvent|dispatchEvent|createEventObject|fireEvent|on|catch|return|split|getElementsByTagName|select|for|className|goog|te|combo|null|setTimeout|500"
         .split("|"), 0, {}))
     </script>
+
+
+
+    <script src="scripts/cartSystem.js"></script>
+    <script src="scripts/cartUi.js"></script>
 
 
 

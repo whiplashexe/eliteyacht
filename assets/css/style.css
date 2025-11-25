@@ -411,6 +411,7 @@ Slider
   font-family: var(--subtext);
   background-color: var(--color2);
   margin-right: 10px;
+  margin-bottom: 10px;
   transition: 300ms all ease;
   border: 1px solid var(--color2);
 }
@@ -473,7 +474,11 @@ Slider
   }
 
   .sliderss .img {
-    margin-top: 20px;
+    margin-top: 30px;
+    /* height: 40vh; */
+  }
+  .sliderss .img img {
+    height: 40vh;
   }
 
   .sliderss .img .mark {
@@ -1585,6 +1590,7 @@ CTA Sales
   color: #fff;
   font-family: var(--subtext);
   margin-right: 15px;
+  margin-bottom: 15px;
 }
 
 .cta-sales .button .btn:first-child {
@@ -1662,6 +1668,13 @@ CTA Sales
   border-color: rgba(255, 255, 255, 0.39);
 }
 
+@media (max-width: 768px) {
+  .cta-sales .button .btn {
+    padding: 13px 20px;
+    margin-right: 5px;
+    font-size: 14px;
+  }
+}
 /* =====================================================================================================================
 CTA Sales
 ===================================================================================================================== */
@@ -1715,6 +1728,11 @@ Info Pages
 }
 .info-pages.dark-ver {
   background-color: #000;
+  background-image: radial-gradient(
+    ellipse at center,
+    rgba(30, 64, 175, 0.35),
+    transparent 60%
+  );
 }
 .info-pages.dark-ver h1 {
   color: #fff;
@@ -1727,6 +1745,22 @@ Info Pages
 }
 .info-pages.dark-ver li {
   color: var(--colorp);
+}
+
+@media (max-width: 768px) {
+  .info-pages h1 {
+    font-size: 40px;
+  }
+  .info-pages p {
+    font-size: 15px;
+  }
+  .info-pages h2 {
+    font-size: 28px;
+  }
+
+  .info-pages li {
+    font-size: 15px;
+  }
 }
 /* =====================================================================================================================
 Info Pages
@@ -1794,6 +1828,24 @@ Brand Lineup
   background: var(--color2);
   font-family: var(--subtext);
   font-size: 15px;
+}
+@media (max-width: 768px) {
+  .brand-lineup .card img {
+    height: 120px;
+  }
+
+  .brand-lineup .card-body {
+    padding: 20px;
+  }
+  .brand-lineup .card h3 {
+    font-size: 19px;
+  }
+  .brand-lineup .card .tag {
+    font-size: 12px;
+  }
+  .brand-lineup .card p {
+    font-size: 14px;
+  }
 }
 /* =====================================================================================================================
 Brand Lineup
@@ -1917,4 +1969,109 @@ Send Inquiry
 }
 /* =====================================================================================================================
 Send Inquiry
+===================================================================================================================== */
+/* =====================================================================================================================
+Login Page
+===================================================================================================================== */
+
+.login-page {
+  min-height: 100vh;
+  background-color: #000;
+  background-image: radial-gradient(
+    ellipse at center,
+    rgba(30, 64, 175, 0.35),
+    transparent 60%
+  );
+  padding: 20px;
+  font-family: var(--subtext);
+}
+
+.login-page h2 {
+  color: #fff;
+  font-size: 30px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  margin: 0 0 15px 0;
+  line-height: 1.4;
+  font-family: var(--primtext);
+}
+.login-page p {
+  font-size: 14px;
+  color: var(--colorp);
+  max-width: 900px;
+  line-height: 1.6;
+  letter-spacing: 0.4px;
+  margin-bottom: 30px;
+  font-weight: 300;
+}
+.login-page .login-box {
+  background: #0b112130;
+  backdrop-filter: blur(10px);
+  padding: 50px;
+  width: 100%;
+  max-width: 480px;
+  border-radius: 20px;
+  border: 1px solid #ffffff20;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+}
+
+.login-page .form-label {
+  color: var(--colorp);
+  font-weight: 300;
+}
+.login-page .login-input {
+  background: #00000030;
+  border: 1px solid #ffffff36;
+  padding: 12px 15px;
+  backdrop-filter: blur(4px);
+  color: #ffffff;
+  border-radius: 10px;
+}
+
+.login-page .login-input::placeholder {
+  color: var(--colorp);
+  font-weight: 300;
+}
+
+.login-page .login-btn {
+  background: #1e5bff;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.login-page .login-btn:hover {
+  background: #3a6bff;
+}
+
+.login-page .regist-box {
+  font-size: 13px;
+  color: var(--colorp);
+  max-width: 900px;
+  line-height: 1.6;
+  letter-spacing: 0.4px;
+  /* margin-bottom: 30px; */
+  font-weight: 300;
+}
+.login-page .forgot-pass {
+  font-size: 13px;
+  color: var(--colorp);
+  max-width: 900px;
+  line-height: 1.6;
+  letter-spacing: 0.4px;
+
+  font-weight: 300;
+}
+.login-page .register-link {
+  color: #4d8dff;
+  text-decoration: none;
+}
+
+.login-page .register-link:hover {
+  text-decoration: underline;
+}
+
+/* =====================================================================================================================
+Login Page
 ===================================================================================================================== */

@@ -141,7 +141,7 @@ html.sticky-header-active #header.header-transparent .header-body:before {
     right: 0;
     bottom: 0;
     left: 0;
-    background: #fff;
+    background: #000;
     z-index: 99999;
     opacity: 0;
     visibility: hidden;
@@ -149,7 +149,7 @@ html.sticky-header-active #header.header-transparent .header-body:before {
   }
 
   #menuWrapper #close {
-    color: #000;
+    color: #fff;
     position: absolute;
     top: 15px;
     right: 20px;
@@ -182,7 +182,7 @@ html.sticky-header-active #header.header-transparent .header-body:before {
   }
 
   .menu-tour a {
-    color: #000;
+    color: #fff;
     text-transform: uppercase;
     font-size: 12px;
     letter-spacing: 1px;
@@ -587,7 +587,7 @@ a {
 @media screen and (max-width: 576px) {
   .title-general h2 {
     font-size: 30px;
-    line-height: 40px;
+    line-height: 35px;
     margin-bottom: 10px;
     text-align: center;
   }

@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "HP SCAB",
+    "img": "assets/img/HP-SCA.jpg",
+    "alt": "HP SCA",
+    "desc": "Compact automatic watermakers for yachts 15–25m.",
+    "link": "single.php"
+  },
+  {
+    "id": 2,
+    "title": "HP SCA",
+    "img": "assets/img/HP-SC5.jpg",
+    "alt": "HP SC",
+    "desc": "Super compact modular systems for most vessels.",
+    "link": "single.php"
+  },
+  {
+    "id": 3,
+    "title": "HP SCE",
+    "img": "assets/img/HP-SCE.jpg",
+    "alt": "HP SCE",
+    "desc": "Economic manual systems for work boats and budget builds.",
+    "link": "single.php"
+  },
+  {
+    "id": 4,
+    "title": "HP SCD",
+    "img": "assets/img/HP-SCD5.jpg",
+    "alt": "HP SCD",
+    "desc": "Duplex high output units for superyachts and commercial vessels.",
+    "link": "single.php"
+  }
+]
